@@ -26,15 +26,9 @@ I'm an engineering specializing in **Communications and Electronics Engineering*
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahmoud-1st&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoud-1st&layout=compact&theme=github_dark&hide_border=true)
-
----
-
 ## 📫 Connect With Me
+
+- WhatsApp:(https://api.whatsapp.com/send/?phone=201270529884)
 - LinkedIn:(https://www.linkedin.com/in/mahmoud-medhat-790b4a359)
 - Instagram:(https://www.instagram.com)
 
